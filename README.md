@@ -62,18 +62,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| Growing Neural Networks | Adaptive neural network width and depth growth |
-| Parking Occupancy Detection | Real-time parking detection using computer vision |
-| Brain MRI Classification | Deep learning-based MRI impairment classification |
-| Protein Family Classification | Machine learning-based protein superfamily prediction |
-| Air Quality Prediction | ESP32 and LSTM-based time-series prediction |
-| [YouTube Speed Control](https://github.com/XREETESHX/youtube-speed-control) | Chrome extension for precise video playback control |
-
----
 
 ## 📊 GitHub Statistics
 
@@ -90,24 +78,6 @@
 
 ---
 
-## 🏆 Achievements
-
-- Solved 500+ Data Structures and Algorithms problems.
-- IEEE IC2SDT 2025 research publication.
-- JEE Main All India Rank 7,224.
-- Participated in Adobe Hackathons.
-
----
-
-## 🌱 Currently Exploring
-
-- Large Language Models
-- Retrieval-Augmented Generation
-- System Design
-- Full Stack Development
-- Applied Machine Learning
-
----
 
 ## 🤝 Connect With Me
 
